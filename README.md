@@ -1,6 +1,6 @@
 # Luna Bliss
 
-A light [Omarchy](https://omarchy.org/) theme inspired by Windows XP’s Luna Blue desktop. A royal blue bar, cream panels and white windows sit above the rolling hills of Bliss.
+A light [Omarchy](https://omarchy.org/) theme inspired by Windows XP’s Luna Blue desktop. A royal blue bar, cream panels and white windows sit above green fields near Etyek, Hungary.
 
 ![Luna Bliss with Fastfetch and Neovim open](preview.png)
 
@@ -29,4 +29,6 @@ Omarchy generates application colors from `colors.toml`. The included `shell.tom
 
 ## Credits
 
-Theme by [Matt1656](https://github.com/Matt1656). The configuration, based on Omarchy’s defaults, is distributed under [GPL-3.0](LICENSE). The included 3840 × 2160 wallpaper is a version of *Bliss*, originally photographed by Charles O’Rear and used on the Windows XP desktop. The wallpaper is excluded from the configuration license and belongs to its respective rights holders.
+Theme by [Matt1656](https://github.com/Matt1656). The configuration, based on Omarchy’s defaults, is distributed under [GPL-3.0](LICENSE).
+
+[Hungary, Etyek, Windows XP, Bliss, 2.jpg](https://commons.wikimedia.org/wiki/File:Hungary,_Etyek,_Windows_XP,_Bliss,_2.jpg) by **Random photos 1989** (2 May 2020) is distributed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The original JPEG is included unchanged under the filename `backgrounds/1-etyek.jpg`. The desktop preview shows a cropped, scaled view of the photograph with application windows and the Omarchy bar over it. The preview is also licensed under CC BY-SA 4.0.
